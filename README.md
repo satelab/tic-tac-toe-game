@@ -5,11 +5,11 @@ A browser-based Tic-Tac-Toe web application built with HTML, CSS, and vanilla Ja
 ## Screenshots
 
 ### Game Interface & Mode Selection
-![Tic-Tac-Toe game board and mode dropdown](screenshots/mode-select.png)
+![Tic-Tac-Toe game board and mode dropdown]
 <img width="954" height="477" alt="image" src="https://github.com/user-attachments/assets/106ab8d2-932a-4a74-8b54-770746e20ef3" />
 
 ### Active Board & Controls
-![Tic-Tac-Toe active grid with Restart Game and Reset Board buttons](screenshots/active-board.png)
+![Tic-Tac-Toe active grid with Restart Game and Reset Board buttons]
 <img width="251" height="420" alt="image" src="https://github.com/user-attachments/assets/6bdf6526-b768-428f-a6b4-6d7d21623254" />
 
 ## Features
