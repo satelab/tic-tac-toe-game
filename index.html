@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tic-Tac-Toe Debugging Game</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="game-container">
+
+        <h1>Tic-Tac-Toe</h1>
+
+        <p class="subtitle">
+            Play against a friend or challenge the computer!
+        </p>
+
+        <div class="controls">
+
+            <label for="game-mode">Choose Game Mode:</label>
+
+            <select id="game-mode">
+
+                <option value="pvp">Player vs Player</option>
+
+                <option value="pvc">Player vs Computer</option>
+
+            </select>
+
+        </div>
+
+        <div class="status" id="game-status">
+            Player X's Turn
+        </div>
+
+        <div class="board" id="game-board">
+
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+
+            <button class="cell" data-index="8"></button>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="restart-btn">
+                Restart Game
+            </button>
+
+            <button id="reset-btn">
+                Reset Board
+            </button>
+
+        </div>
+
+        <p class="instruction">
+            First player to get three marks in a row wins.
+            If all cells are filled without a winner, the game is a draw.
+        </p>
+
+    </main>
+
+</body>
+</html>
